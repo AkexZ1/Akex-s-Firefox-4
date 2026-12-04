@@ -1,0 +1,21 @@
+@-moz-document url("about:newtab"), url("about:home") {
+  .search-wrapper,
+  .search-inner-wrapper,
+  .search-handoff-button,
+  .search-handoff-button .fake-textbox,
+  .search-handoff-button .fake-editable,
+  .search-wrapper input,
+  .search-wrapper button,
+  #newtab-search-text,
+  .search-button,
+  .search-handoff-button::before,
+  .search-handoff-button::after {
+    border-radius: 0 !important;
+  }
+
+  .search-handoff-button,
+  .search-wrapper input,
+  #newtab-search-text {
+    clip-path: none !important;
+  }
+}

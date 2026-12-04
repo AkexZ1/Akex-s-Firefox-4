@@ -1,0 +1,395 @@
+@media not -moz-pref("AeroFirefox.transparency.transparent-toolbar") {
+  @media not -moz-pref("AeroFirefox.transparency.fully-transparent-toolbar") {
+    #nav-bar {
+      background-color: var(--ff4-tb-top) !important;
+      background-image: linear-gradient(var(--ff4-tb-top), var(--ff4-tb-bot) calc(100% - 4px), var(--ff4-tb-edge)) !important;
+    }
+    /* when a bookmarks bar follows, the darker edge belongs to it, not to the nav bar */
+    #navigator-toolbox:has(#PersonalToolbar:not([collapsed="true"])) #nav-bar {
+      background-image: linear-gradient(var(--ff4-tb-top), var(--ff4-tb-bot)) !important;
+    }
+  }
+}
+
+#nav-bar {
+  box-sizing: border-box !important;
+  min-height: var(--ff4-nav-h) !important;
+  max-height: var(--ff4-nav-h) !important;
+  padding: 0 4px 0 0 !important;
+  border: none !important;
+  border-top: 1px solid var(--ff4-nav-border) !important;
+  box-shadow: none !important;
+  color: var(--ff4-text);
+  --toolbarbutton-outer-padding: 0px;
+  --toolbarbutton-inner-padding: 0px;
+}
+
+#nav-bar-customization-target {
+  align-items: center;
+  position: relative;
+  top: var(--ff4-nav-offset);
+}
+
+#urlbar-container {
+  order: 1;
+  --urlbar-container-height: var(--ff4-nav-h) !important;
+  margin: 0 !important;
+  padding-block: 6.5px !important;
+  padding-inline: 4px 0 !important;
+  align-self: stretch;
+}
+
+#urlbar {
+  --urlbar-height: var(--ff4-field-h) !important;
+  --urlbar-min-height: var(--ff4-field-h) !important;
+  --urlbar-margin-inline: 0px !important;
+  --urlbar-padding-block: 0px !important;
+  --urlbar-toolbar-height: var(--ff4-field-h) !important;
+  min-height: var(--ff4-field-h) !important;
+  height: var(--ff4-field-h) !important;
+  margin: 0 !important;
+  color: var(--ff4-field-text) !important;
+}
+
+#urlbar-background,
+#urlbar[focused] > #urlbar-background,
+#urlbar[open] > #urlbar-background {
+  border: 1px solid var(--ff4-field-border) !important;
+  border-bottom-color: var(--ff4-field-border-bottom) !important;
+  border-radius: var(--ff4-radius) !important;
+  background-color: var(--ff4-field-top) !important;
+  background-image: linear-gradient(var(--ff4-field-top), var(--ff4-field-bot)) !important;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .7), 0 1px 1px rgba(0, 0, 0, .06) inset !important;
+  outline: none !important;
+}
+
+#urlbar[focused] > #urlbar-background {
+  border-color: var(--ff4-field-focus) !important;
+  box-shadow: 0 0 1px 1px color-mix(in srgb, var(--ff4-field-focus) 55%, transparent) !important;
+}
+
+#urlbar-input-container {
+  height: 100% !important;
+  padding-inline-end: 0 !important;
+  border: none !important;
+  border-radius: var(--ff4-radius) !important;
+}
+
+#urlbar #page-action-buttons {
+  margin-inline-end: 32px !important;
+}
+
+#urlbar {
+  border-radius: var(--ff4-radius) !important;
+}
+
+#urlbar-input {
+  color: var(--ff4-field-text) !important;
+}
+
+#tracking-protection-icon-container,
+#tracking-protection-icon-box,
+#tracking-protection-icon,
+#trust-icon-container,
+#trust-icon-box,
+#trust-icon,
+#urlbar .urlbar-trust-icon,
+#urlbar [id*="trust-icon"],
+#urlbar [id*="tracking-protection-icon"] {
+  display: none !important;
+  visibility: collapse !important;
+  width: 0 !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+@media not -moz-pref("ff4.keep-identity-box") {
+  #identity-box {
+    display: none !important;
+  }
+}
+
+#home-button {
+  order: 0 !important;
+  margin: 0 0 0 4px !important;
+}
+
+#identity-box {
+  align-self: stretch;
+  margin: 0 !important;
+  padding: 0 6px !important;
+  min-width: 26px;
+  box-sizing: border-box;
+  border-inline-end: 1px solid rgba(0, 0, 0, .2) !important;
+  border-radius: 0 !important;
+  background-image: linear-gradient(rgba(255, 255, 255, .9), rgba(0, 0, 0, .06)) !important;
+  box-shadow: 1px 0 0 rgba(255, 255, 255, .7) inset !important;
+}
+
+#identity-box .identity-box-button,
+#identity-box #identity-icon-box,
+#identity-box #identity-permission-box {
+  background: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  margin: 0 !important;
+}
+
+#identity-box:hover {
+  background-image: linear-gradient(#fff, rgba(0, 0, 0, .02)) !important;
+}
+
+/* Bookmark star + the little drop-down arrow after it */
+#star-button {
+  list-style-image: url("images/fx4/star.png") !important;
+  -moz-context-properties: unset !important;
+  fill: unset !important;
+}
+
+#star-button:hover               { list-style-image: url("images/fx4/star-hover.png") !important; }
+#star-button:hover:active        { list-style-image: url("images/fx4/star-active.png") !important; }
+
+#star-button[starred]            { list-style-image: url("images/fx4/starred.png") !important; }
+#star-button[starred]:hover      { list-style-image: url("images/fx4/starred-hover.png") !important; }
+#star-button[starred]:hover:active { list-style-image: url("images/fx4/starred-active.png") !important; }
+
+#star-button-box {
+  position: relative;
+  margin-inline-end: 14px !important;
+}
+
+#star-button-box::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: -14px;
+  top: 50%;
+  margin-top: -5px;
+  width: 13px;
+  height: 11px;
+  background: url("images/fx4/dropmarker.png") no-repeat center;
+  pointer-events: none;
+}
+
+@media not -moz-pref("ff4.disable-reload-in-urlbar") {
+
+  #stop-reload-button {
+    order: 2 !important;
+    position: relative !important;
+    z-index: 3;
+    box-sizing: border-box !important;
+    width: 27px !important;
+    height: calc(var(--ff4-field-h) - 2px) !important;
+    margin: 0 4px 0 -29px !important;
+    padding: 0 !important;
+    border-inline-start: 1px solid rgba(0, 0, 0, .25) !important;
+    border-radius: 0 !important;
+    background: none !important;
+    align-self: center !important;
+    --toolbarbutton-hover-background: transparent;
+    --toolbarbutton-active-background: transparent;
+  }
+
+  #stop-reload-button::before,
+  #stop-reload-button::after {
+    display: none !important;
+  }
+
+
+  #stop-reload-button > #reload-button,
+  #stop-reload-button > #stop-button {
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    background: none !important;
+    --toolbarbutton-hover-background: transparent;
+    --toolbarbutton-active-background: transparent;
+  }
+}
+
+#search-container {
+  order: 3;
+  margin: 0 0 0 4px !important;
+  padding: 0 !important;
+  min-width: 140px;
+}
+
+#searchbar,
+#searchbar .searchbar-textbox {
+  height: var(--ff4-field-h) !important;
+  min-height: var(--ff4-field-h) !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  border: 1px solid var(--ff4-field-border) !important;
+  border-bottom-color: var(--ff4-field-border-bottom) !important;
+  border-radius: var(--ff4-radius) !important;
+  background-color: var(--ff4-field-top) !important;
+  background-image: linear-gradient(var(--ff4-field-top), var(--ff4-field-bot)) !important;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .7), 0 1px 1px rgba(0, 0, 0, .06) inset !important;
+  color: var(--ff4-field-text) !important;
+}
+
+#searchbar .searchbar-textbox {
+  border: none !important;
+  box-shadow: none !important;
+  background: none !important;
+  height: 100% !important;
+}
+
+#searchbar:focus-within {
+  border-color: var(--ff4-field-focus) !important;
+  box-shadow: 0 0 1px 1px color-mix(in srgb, var(--ff4-field-focus) 55%, transparent) !important;
+}
+
+#searchbar .searchbar-input,
+#searchbar input {
+  font-style: italic;
+}
+
+#searchbar input:focus {
+  font-style: normal;
+}
+
+#searchbar .searchbar-search-button {
+  margin: 0 !important;
+  padding: 0 5px 0 4px !important;
+  background: none !important;
+  position: relative;
+}
+
+#searchbar .searchbar-search-button::after {
+  content: "";
+  width: 13px;
+  height: 11px;
+  margin-inline-start: 1px;
+  background: url("images/fx4/dropmarker.png") no-repeat center;
+  align-self: center;
+}
+
+#searchbar .search-go-button {
+  list-style-image: url("images/fx4/search.png") !important;
+  fill: unset !important;
+  -moz-context-properties: unset !important;
+  padding: 0 5px !important;
+  background: none !important;
+}
+
+#searchbar .search-go-button:hover { list-style-image: url("images/fx4/search-hover.png") !important; }
+#searchbar .search-go-button:hover:active { list-style-image: url("images/fx4/search-active.png") !important; }
+#home-button,
+#library-button,
+#bookmarks-menu-button {
+  order: 4;
+  box-sizing: border-box !important;
+  width: 28px !important;
+  height: var(--ff4-field-h) !important;
+  min-width: 0 !important;
+  margin: 0 0 0 4px !important;
+  padding: 0 !important;
+  border: 1px solid var(--ff4-btn-border) !important;
+  border-radius: var(--ff4-radius) !important;
+  background-color: var(--ff4-btn-top) !important;
+  background-image: linear-gradient(var(--ff4-btn-top), var(--ff4-btn-bot)) !important;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .7), 0 1px 0 rgba(255, 255, 255, .8) inset !important;
+  align-self: center;
+  --toolbarbutton-hover-background: transparent;
+  --toolbarbutton-active-background: transparent;
+  --toolbarbutton-icon-fill: unset;
+}
+
+#library-button,
+#bookmarks-menu-button {
+  order: 5;
+  width: 36px !important;
+}
+
+#home-button:hover,
+#library-button:hover,
+#bookmarks-menu-button:hover {
+  background-image: linear-gradient(#fff, color-mix(in srgb, var(--ff4-btn-bot) 70%, white)) !important;
+  border-color: color-mix(in srgb, var(--ff4-btn-border) 70%, #3a78b8) !important;
+}
+
+#home-button:hover:active,
+#library-button:hover:active,
+#bookmarks-menu-button:hover:active,
+#library-button[open] {
+  background-image: linear-gradient(color-mix(in srgb, var(--ff4-btn-bot) 85%, black), var(--ff4-btn-top)) !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .3) inset !important;
+}
+
+#home-button { list-style-image: url("images/fx4/tb-home.png") !important; }
+#library-button { list-style-image: url("images/fx4/tb-bookmarks.png") !important; }
+
+#home-button > .toolbarbutton-icon,
+#library-button > .toolbarbutton-icon {
+  width: 18px !important;
+  height: 18px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: none !important;
+  fill: unset !important;
+  border-radius: 0 !important;
+}
+
+#library-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+#library-button::after {
+  content: "";
+  width: 13px;
+  height: 11px;
+  margin-inline-start: -1px;
+  background: url("images/fx4/dropmarker.png") no-repeat center;
+  pointer-events: none;
+}
+
+#bookmarks-menu-button .toolbarbutton-menubutton-button { list-style-image: url("images/fx4/tb-bookmarks.png") !important; }
+#bookmarks-menu-button .toolbarbutton-menubutton-button > .toolbarbutton-icon { fill: unset !important; }
+#bookmarks-menu-button .toolbarbutton-menubutton-dropmarker { list-style-image: url("images/fx4/dropmarker.png") !important; -moz-image-region: auto !important; }
+
+#nav-bar-customization-target > :is(#downloads-button, #unified-extensions-button, #fxa-toolbar-menu-button, #sidebar-button, #reset-pbm-toolbar-button, #firefox-view-button, .webextension-browser-action, toolbaritem[id$="-browser-action"]) {
+  order: 6 !important;
+  margin-inline-start: 4px !important;
+}
+
+#unified-extensions-button { order: 7 !important; }
+
+#PersonalToolbar {
+  min-height: 24px !important;
+  padding: 2px 4px !important;
+  border: none !important;
+  border-top: 1px solid rgba(255, 255, 255, .6) !important;
+  background-color: var(--ff4-tb-bot) !important;
+  background-image: linear-gradient(var(--ff4-tb-top), var(--ff4-tb-bot) calc(100% - 4px), var(--ff4-tb-edge)) !important;
+  box-shadow: none !important;
+  color: var(--ff4-text);
+}
+
+#PersonalToolbar .bookmark-item {
+  margin: 0 1px !important;
+  padding: 1px 6px !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--ff4-radius) !important;
+  background: none !important;
+}
+
+#PersonalToolbar .bookmark-item:hover {
+  border-color: var(--ff4-btn-border) !important;
+  background-image: linear-gradient(rgba(255, 255, 255, .9), rgba(255, 255, 255, .25)) !important;
+}
+
+#PersonalToolbar .bookmark-item:is(:hover:active, [open]) {
+  border-color: var(--ff4-btn-border) !important;
+  background-image: linear-gradient(rgba(0, 0, 0, .08), rgba(255, 255, 255, .35)) !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .25) inset !important;
+}
+
+:root:not([customizing]) #nav-bar toolbarspring {
+  display: none !important;
+}

@@ -1,0 +1,518 @@
+@media not -moz-pref("AeroFirefox.aero-travel") {
+
+  #nav-bar #back-button,
+  #nav-bar #forward-button {
+    -moz-appearance: none !important;
+    appearance: none !important;
+    box-sizing: border-box !important;
+    min-width: 0 !important;
+    align-self: center !important;
+    -moz-context-properties: unset !important;
+    fill: unset !important;
+    --toolbarbutton-hover-background: transparent;
+    --toolbarbutton-active-background: transparent;
+    --toolbarbutton-outer-padding: 0px;
+    --toolbarbutton-inner-padding: 0px;
+    --toolbarbutton-icon-fill: unset;
+  }
+
+  #nav-bar #back-button > .toolbarbutton-icon,
+  #nav-bar #forward-button > .toolbarbutton-icon {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: none !important;
+    border-radius: 0 !important;
+    outline: none !important;
+    fill: unset !important;
+    -moz-context-properties: unset !important;
+  }
+
+  #nav-bar #back-button {
+    list-style-image: url("images/fx4/tb-back-large.png") !important;
+    position: relative;
+    z-index: 1;
+    width: 30px !important;
+    height: 30px !important;
+    margin: -2px 0 -2px 6px !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 10000px !important;
+    background-color: transparent !important;
+    background-image: linear-gradient(rgba(251, 252, 253, .97), rgba(246, 247, 248, .5) 49%,
+                                      rgba(231, 232, 233, .45) 51%, rgba(225, 226, 229, .2)) !important;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .3) inset,
+                0 0 0 2px rgba(255, 255, 255, .1) inset,
+                0 0 0 1px rgba(0, 0, 0, .15),
+                0 1px 0 rgba(0, 0, 0, .4),
+                0 1px 1px rgba(0, 0, 0, .3),
+                1px 2px 1px rgba(0, 0, 0, .2) !important;
+  }
+
+  #nav-bar #back-button > .toolbarbutton-icon {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  #nav-bar #back-button:not([disabled="true"]):not([open="true"]):not(:active):hover {
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .3) inset,
+                0 0 0 2px rgba(255, 255, 255, .1) inset,
+                0 0 0 1px hsla(190, 50%, 40%, .3),
+                0 1px 0 rgba(0, 0, 0, .4),
+                0 1px 1px rgba(0, 0, 0, .3),
+                1px 2px 1px rgba(0, 0, 0, .2),
+                0 0 5px 1px hsl(190, 90%, 80%) !important;
+    transition: box-shadow .3s ease-in;
+  }
+
+  #nav-bar #back-button:not([disabled="true"]):hover:active,
+  #nav-bar #back-button[open="true"] {
+    box-shadow: 0 0 6.5px rgba(0, 0, 0, .4) inset,
+                0 0 2px rgba(0, 0, 0, .4) inset,
+                0 0 0 1px rgba(0, 0, 0, .65),
+                0 2px 0 rgba(255, 255, 255, .4) !important;
+  }
+
+  #nav-bar #forward-button {
+    list-style-image: url("images/fx4/tb-forward.png") !important;
+    width: 29px !important;
+    height: 22px !important;
+    margin: 0 0 0 -6px !important;
+    padding: 0 3px 0 7px !important;
+    border: 1px solid !important;
+    border-left-style: none !important;
+    border-color: rgba(0, 0, 0, .12) rgba(0, 0, 0, .19) rgba(0, 0, 0, .38) !important;
+    border-radius: 0 var(--ff4-radius) var(--ff4-radius) 0 !important;
+    background-color: rgba(151, 152, 153, .05) !important;
+    background-image: linear-gradient(rgba(251, 252, 253, .95), rgba(246, 247, 248, .47) 49%,
+                                      rgba(231, 232, 233, .45) 51%, rgba(225, 226, 229, .3)) !important;
+    background-clip: padding-box !important;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .3) inset,
+                0 0 0 2px rgba(255, 255, 255, .1) inset,
+                0 1px 0 rgba(0, 0, 0, .15) !important;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2229%22 height=%2222%22 viewBox=%220 0 29 22%22 preserveAspectRatio=%22none%22%3E%3Cpath fill-rule=%22evenodd%22 d=%22M0 0H29V22H0Z M-31.61 11.0 a18.27 13.86 0 1 0 36.54 0 a18.27 13.86 0 1 0 -36.54 0Z%22/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2229%22 height=%2222%22 viewBox=%220 0 29 22%22 preserveAspectRatio=%22none%22%3E%3Cpath fill-rule=%22evenodd%22 d=%22M0 0H29V22H0Z M-31.61 11.0 a18.27 13.86 0 1 0 36.54 0 a18.27 13.86 0 1 0 -36.54 0Z%22/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  }
+
+  #nav-bar #forward-button > .toolbarbutton-icon {
+    width: 18px !important;
+    height: 18px !important;
+  }
+
+  #nav-bar #forward-button:not([disabled="true"]):not(:active):hover {
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2229%22 height=%2222%22 viewBox=%220 0 29 22%22 preserveAspectRatio=%22none%22%3E%3Cpath fill-rule=%22evenodd%22 d=%22M0 0H29V22H0Z M-26.97 11.0 a16.82 12.76 0 1 0 33.64 0 a16.82 12.76 0 1 0 -33.64 0Z%22/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2229%22 height=%2222%22 viewBox=%220 0 29 22%22 preserveAspectRatio=%22none%22%3E%3Cpath fill-rule=%22evenodd%22 d=%22M0 0H29V22H0Z M-26.97 11.0 a16.82 12.76 0 1 0 33.64 0 a16.82 12.76 0 1 0 -33.64 0Z%22/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    background-color: hsla(190, 60%, 70%, .5) !important;
+    border-color: hsla(190, 50%, 65%, .8) hsla(190, 50%, 50%, .8) hsla(190, 50%, 40%, .8) !important;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .3) inset,
+                0 0 0 1.5px rgba(255, 255, 255, .1) inset,
+                0 1px 0 rgba(0, 0, 0, .1),
+                0 0 3.5px hsl(190, 90%, 80%) !important;
+    transition: background-color .4s ease-in, border-color .3s ease-in;
+  }
+
+  #nav-bar #forward-button:not([disabled="true"]):hover:active,
+  #nav-bar #forward-button[open="true"] {
+    background-color: transparent !important;
+    border-color: rgba(0, 0, 0, .65) rgba(0, 0, 0, .55) rgba(0, 0, 0, .5) !important;
+    box-shadow: 0 0 6.5px rgba(0, 0, 0, .4) inset,
+                0 0 2px rgba(0, 0, 0, .4) inset,
+                0 1px 0 rgba(255, 255, 255, .4) !important;
+  }
+
+  #nav-bar #back-button[disabled="true"],
+  #nav-bar #forward-button[disabled="true"] {
+    opacity: .8 !important;
+  }
+
+  #nav-bar #back-button[disabled="true"] > .toolbarbutton-icon,
+  #nav-bar #forward-button[disabled="true"] > .toolbarbutton-icon {
+    opacity: .4 !important;
+  }
+
+  #nav-bar #back-button::before,
+  #nav-bar #back-button::after,
+  #nav-bar #forward-button::before,
+  #nav-bar #forward-button::after {
+    display: none !important;
+  }
+}
+
+#reload-button .toolbarbutton-animatable-box,
+#stop-button .toolbarbutton-animatable-box {
+  display: none !important;
+}
+
+@media not -moz-pref("ff4.disable-reload-in-urlbar") {
+
+  #stop-reload-button > #reload-button,
+  #stop-reload-button > #stop-button {
+    border-radius: 0 !important;
+    -moz-context-properties: unset !important;
+    fill: unset !important;
+    background-origin: border-box;
+  }
+
+  #stop-reload-button > #reload-button > .toolbarbutton-icon,
+  #stop-reload-button > #stop-button > .toolbarbutton-icon {
+    width: 14px !important;
+    height: 14px !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+    background: none !important;
+    border-radius: 0 !important;
+    fill: unset !important;
+    -moz-context-properties: unset !important;
+  }
+
+  #stop-reload-button > #reload-button { list-style-image: url("images/fx4/urlbar-reload.png") !important; }
+  #stop-reload-button > #stop-button   { list-style-image: url("images/fx4/urlbar-stop.png") !important; }
+  #stop-reload-button > #reload-button:not([disabled]):hover {
+    list-style-image: url("images/fx4/urlbar-reload-hover.png") !important;
+    background-image: linear-gradient(rgb(162, 207, 241), rgb(111, 178, 225) 49%,
+                                      rgb(91, 159, 217) 51%, rgb(62, 138, 200)) !important;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, .1) inset,
+                -1px -1px 1px rgba(255, 255, 255, .25) inset !important;
+  }
+
+  /* stop: red glass */
+  #stop-reload-button > #stop-button {
+    background-image: linear-gradient(rgb(231, 162, 140), rgb(209, 119, 100) 49%,
+                                      rgb(193, 92, 78) 51%, rgb(173, 72, 58)) !important;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, .1) inset,
+                -1px -1px 1px rgba(255, 255, 255, .25) inset !important;
+  }
+
+  #stop-reload-button > #stop-button:hover {
+    background-image: linear-gradient(rgb(244, 156, 128), rgb(215, 101, 77) 49%,
+                                      rgb(194, 66, 48) 51%, rgb(170, 41, 23)) !important;
+  }
+
+  #stop-reload-button > #reload-button:not([disabled]):hover:active,
+  #stop-reload-button > #stop-button:hover:active {
+    box-shadow: 0 0 6.5px rgba(0, 0, 0, .4) inset,
+                0 0 2px rgba(0, 0, 0, .4) inset !important;
+  }
+}
+
+@media -moz-pref("ff4.disable-reload-in-urlbar") {
+  #reload-button { list-style-image: url("images/fx4/tb-reload.png") !important; }
+  #stop-button   { list-style-image: url("images/fx4/tb-stop.png") !important; }
+
+  #reload-button > .toolbarbutton-icon,
+  #stop-button > .toolbarbutton-icon {
+    width: 18px !important;
+    height: 18px !important;
+    padding: 0 !important;
+    background: none !important;
+    fill: unset !important;
+    -moz-context-properties: unset !important;
+  }
+}
+
+.bookmark-item:not([container]):not([query]):not([image]):not([livemarkItem]) {
+  list-style-image: url("images/fx4/page.png") !important;
+  -moz-image-region: auto !important;
+}
+
+.bookmark-item[container]:not([livemark]):not([query]),
+.bookmark-item[type="menu"]:not([livemark]):not([query]):not([id]),
+menu.bookmark-item:not([livemark]):not([query]):not([id]),
+toolbarbutton.bookmark-item[container]:not([livemark]):not([query]),
+.bookmark-item[query][hostContainer] {
+  list-style-image: url("images/fx4/folder.png") !important;
+  -moz-image-region: auto !important;
+  -moz-context-properties: unset !important;
+  fill: unset !important;
+}
+
+.bookmark-item[container][open]:not([livemark]):not([query]),
+.bookmark-item[type="menu"][open]:not([livemark]):not([query]):not([id]),
+menu.bookmark-item[open]:not([livemark]):not([query]):not([id]),
+.bookmark-item[query][hostContainer][open] {
+  list-style-image: url("images/fx4/folder-open.png") !important;
+}
+
+.bookmark-item[container][livemark] {
+  list-style-image: url("images/fx4/livemark-folder.png") !important;
+  -moz-image-region: auto !important;
+}
+
+.bookmark-item[livemarkItem] {
+  list-style-image: url("images/fx4/livemark-item.png") !important;
+  -moz-image-region: auto !important;
+}
+
+.bookmark-item[query]:not([hostContainer]):not([tagContainer]):not([dayContainer]) {
+  list-style-image: url("images/fx4/places-query.png") !important;
+  -moz-image-region: auto !important;
+}
+
+.bookmark-item[query][tagContainer] {
+  list-style-image: url("images/fx4/places-tag.png") !important;
+  -moz-image-region: auto !important;
+}
+
+.bookmark-item[query][dayContainer] {
+  list-style-image: url("images/fx4/places-calendar.png") !important;
+  -moz-image-region: auto !important;
+}
+
+#OtherBookmarks,
+#BMB_unsortedBookmarks,
+#menu_unsortedBookmarks,
+#BMB_unsortedBookmarksPopup,
+#OtherBookmarksFolderMenu {
+  list-style-image: url("images/fx4/places-unsortedBookmarks.png") !important;
+  -moz-image-region: auto !important;
+}
+
+#BMB_bookmarksToolbar,
+#bookmarksToolbarFolderMenu,
+#BMB_bookmarksToolbarPopup {
+  list-style-image: url("images/fx4/places-bookmarksToolbar.png") !important;
+  -moz-image-region: auto !important;
+}
+
+#BMB_bookmarksShowAll,
+#bookmarksShowAll,
+#BMB_viewBookmarksSidebar {
+  list-style-image: url("images/fx4/places-allBookmarks.png") !important;
+  -moz-image-region: auto !important;
+}
+
+treechildren::-moz-tree-image(title, container) {
+  list-style-image: url("images/fx4/folder.png") !important;
+  -moz-image-region: auto !important;
+}
+
+treechildren::-moz-tree-image(title, container, open) {
+  list-style-image: url("images/fx4/folder-open.png") !important;
+}
+
+treechildren::-moz-tree-image(title, livemark) {
+  list-style-image: url("images/fx4/livemark-folder.png") !important;
+}
+
+treechildren::-moz-tree-image(title, query) {
+  list-style-image: url("images/fx4/places-query.png") !important;
+}
+
+treechildren::-moz-tree-image(title, query, tagContainer),
+treechildren::-moz-tree-image(title, query, OrganizerQuery_Tags) {
+  list-style-image: url("images/fx4/places-tag.png") !important;
+}
+
+treechildren::-moz-tree-image(title, query, dayContainer) {
+  list-style-image: url("images/fx4/places-calendar.png") !important;
+}
+
+treechildren::-moz-tree-image(title, query, hostContainer) {
+  list-style-image: url("images/fx4/folder.png") !important;
+}
+
+treechildren::-moz-tree-image(title, query, hostContainer, open) {
+  list-style-image: url("images/fx4/folder-open.png") !important;
+}
+
+treechildren::-moz-tree-image(title, query, OrganizerQuery_History) {
+  list-style-image: url("images/fx4/places-history.png") !important;
+}
+
+treechildren::-moz-tree-image(title, query, OrganizerQuery_AllBookmarks) {
+  list-style-image: url("images/fx4/places-allBookmarks.png") !important;
+}
+
+treechildren::-moz-tree-image(title, query, OrganizerQuery_BookmarksMenu) {
+  list-style-image: url("images/fx4/places-bookmarksMenu.png") !important;
+}
+
+treechildren::-moz-tree-image(title, query, OrganizerQuery_BookmarksToolbar) {
+  list-style-image: url("images/fx4/places-bookmarksToolbar.png") !important;
+}
+
+treechildren::-moz-tree-image(title, query, OrganizerQuery_UnfiledBookmarks) {
+  list-style-image: url("images/fx4/places-unsortedBookmarks.png") !important;
+}
+
+:root {
+  --panel-border-radius: var(--ff4-radius) !important;
+  --arrowpanel-border-radius: var(--ff4-radius) !important;
+  --border-radius-small: var(--ff4-radius) !important;
+  --border-radius-medium: var(--ff4-radius) !important;
+  --border-radius-large: var(--ff4-radius) !important;
+  --urlbar-container-radius: var(--ff4-radius) !important;
+  --urlbar-icon-border-radius: var(--ff4-radius) !important;
+  --toolbarbutton-border-radius: var(--ff4-radius) !important;
+}
+
+panel,
+menupopup,
+menupopup::part(content),
+panel::part(content),
+.panel-arrowcontent,
+.panel-viewcontainer,
+.panel-viewstack,
+.panel-subviewbody,
+panelview,
+.subviewbutton,
+.subviewbutton-nav,
+menuitem,
+menu,
+.urlbarView,
+.urlbarView-body-outer,
+.urlbarView-body-inner,
+.urlbarView-results,
+.urlbarView-row,
+.urlbarView-row-inner,
+.urlbarView-button,
+#urlbar-background,
+#urlbar[breakout][breakout-extend] > #urlbar-background,
+#urlbar[focused] > #urlbar-background,
+#urlbar[open] > #urlbar-background,
+#urlbar-input-container,
+#searchbar,
+#searchbar .searchbar-textbox,
+#identity-box,
+.urlbar-page-action,
+.urlbar-icon {
+  border-radius: var(--ff4-radius) !important;
+}
+
+:is(#downloads-button, #unified-extensions-button, #forget-button, #sidebar-button,
+    #firefox-view-button, #fxa-toolbar-menu-button, #reset-pbm-toolbar-button) {
+  box-sizing: border-box !important;
+  width: 28px !important;
+  height: var(--ff4-field-h) !important;
+  min-width: 0 !important;
+  margin: 0 0 0 4px;
+  padding: 0 !important;
+  border: 1px solid var(--ff4-btn-border) !important;
+  border-radius: var(--ff4-radius) !important;
+  background-color: var(--ff4-btn-top) !important;
+  background-image: linear-gradient(var(--ff4-btn-top), var(--ff4-btn-bot)) !important;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .7), 0 1px 0 rgba(255, 255, 255, .8) inset !important;
+  align-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  --toolbarbutton-hover-background: transparent;
+  --toolbarbutton-active-background: transparent;
+  --toolbarbutton-icon-fill: unset;
+}
+
+:is(#downloads-button, #unified-extensions-button, #forget-button, #sidebar-button,
+    #firefox-view-button, #fxa-toolbar-menu-button, #reset-pbm-toolbar-button):hover {
+  background-image: linear-gradient(#fff, color-mix(in srgb, var(--ff4-btn-bot) 70%, white)) !important;
+  border-color: color-mix(in srgb, var(--ff4-btn-border) 70%, #3a78b8) !important;
+}
+
+:is(#downloads-button, #unified-extensions-button, #forget-button, #sidebar-button,
+    #firefox-view-button, #fxa-toolbar-menu-button, #reset-pbm-toolbar-button):is(:hover:active, [open], [checked]) {
+  background-image: linear-gradient(color-mix(in srgb, var(--ff4-btn-bot) 85%, black), var(--ff4-btn-top)) !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .3) inset !important;
+}
+
+:is(#downloads-button, #unified-extensions-button, #forget-button, #sidebar-button,
+    #firefox-view-button, #fxa-toolbar-menu-button, #reset-pbm-toolbar-button) > .toolbarbutton-icon,
+:is(#downloads-button, #unified-extensions-button, #forget-button, #sidebar-button,
+    #firefox-view-button, #fxa-toolbar-menu-button, #reset-pbm-toolbar-button) > .toolbarbutton-badge-stack {
+  width: auto !important;
+  height: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+#unified-extensions-button {
+  list-style-image: url("images/fx4/addons.png") !important;
+  -moz-context-properties: unset !important;
+  fill: unset !important;
+}
+
+#unified-extensions-button .toolbarbutton-icon {
+  width: 16px !important;
+  height: 16px !important;
+  -moz-context-properties: unset !important;
+  fill: unset !important;
+}
+
+#downloads-button {
+  list-style-image: url("images/fx4/tb-downloads.png") !important;
+  -moz-context-properties: unset !important;
+}
+
+#downloads-button #downloads-indicator-icon,
+#downloads-button .toolbarbutton-icon {
+  list-style-image: url("images/fx4/tb-downloads.png") !important;
+  background: url("images/fx4/tb-downloads.png") no-repeat center / 18px 18px !important;
+  width: 18px !important;
+  height: 18px !important;
+  -moz-context-properties: unset !important;
+  fill: unset !important;
+  animation: none !important;
+}
+
+#urlbar,
+#urlbar-container,
+#nav-bar,
+#searchbar,
+#search-container {
+  --urlbar-container-radius: var(--ff4-radius) !important;
+  --urlbar-radius: var(--ff4-radius) !important;
+  --urlbar-icon-border-radius: var(--ff4-radius) !important;
+  --toolbarbutton-border-radius: var(--ff4-radius) !important;
+  --border-radius-small: var(--ff4-radius) !important;
+  --border-radius-medium: var(--ff4-radius) !important;
+  --border-radius-large: var(--ff4-radius) !important;
+  --border-radius-circle: var(--ff4-radius) !important;
+  --panel-border-radius: var(--ff4-radius) !important;
+}
+
+#urlbar,
+#urlbar *,
+#urlbar::before,
+#urlbar::after,
+#urlbar-container,
+#urlbar-input-container,
+#urlbar-background,
+.urlbarView,
+.urlbarView *,
+#searchbar,
+#searchbar * {
+  border-radius: var(--ff4-radius) !important;
+}
+
+#urlbar[breakout][breakout-extend],
+#urlbar[breakout][breakout-extend] > #urlbar-background,
+#urlbar[breakout][breakout-extend] .urlbarView,
+#urlbar[breakout][breakout-extend] .urlbarView-body-outer,
+#urlbar[breakout][breakout-extend] .urlbarView-body-inner {
+  border-radius: 0 !important;
+  clip-path: none !important;
+}
+
+menupopup[placespopup] > menu:not([livemark]):not([query]),
+menupopup[placespopup] > menu:not([livemark]):not([query]) > .menu-icon,
+menupopup[placespopup] > menu:not([livemark]):not([query]) > .menu-iconic-left > .menu-iconic-icon,
+menupopup[placespopup] > menu[container]:not([livemark]):not([query]),
+menupopup[placespopup] > .bookmark-item[container]:not([livemark]):not([query]) > .menu-icon {
+  list-style-image: url("images/fx4/folder.png") !important;
+  -moz-image-region: auto !important;
+  -moz-context-properties: unset !important;
+  fill: unset !important;
+}
+
+menupopup[placespopup] > menu[open]:not([livemark]):not([query]),
+menupopup[placespopup] > menu[open]:not([livemark]):not([query]) > .menu-icon,
+menupopup[placespopup] > menu[open]:not([livemark]):not([query]) > .menu-iconic-left > .menu-iconic-icon {
+  list-style-image: url("images/fx4/folder-open.png") !important;
+}
+
+menupopup[placespopup] > menu:not([livemark]):not([query]) > .menu-icon,
+menupopup[placespopup] > menu:not([livemark]):not([query]) > .menu-iconic-left > .menu-iconic-icon {
+  width: 16px !important;
+  height: 16px !important;
+}

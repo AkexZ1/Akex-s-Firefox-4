@@ -1,0 +1,66 @@
+:root {
+  --ff4-title-h: 32px;
+  --ff4-tab-h: 32px;
+  --ff4-nav-h: 39px;
+  --ff4-field-h: 25px;
+  --ff4-nav-offset: 3.5px;
+  --ff4-appbutton-left: 2px;
+  --ff4-appbutton-w: 92px;
+  --ff4-appbutton-h: 19px;
+  --ff4-radius: 0px;
+  --ff4-text: var(--toolbar-color, CanvasText);
+  --ff4-tb-top: color-mix(in srgb, var(--toolbar-bgcolor, #f9f9fb) 88%, white);
+  --ff4-tb-bot: color-mix(in srgb, var(--toolbar-bgcolor, #f9f9fb) 94%, black);
+  --ff4-tb-edge: color-mix(in srgb, var(--toolbar-bgcolor, #f9f9fb) 86%, black);
+  --ff4-border: var(--chrome-content-separator-color, rgba(0, 0, 0, .35));
+  --ff4-nav-border: color-mix(in srgb, var(--ff4-border) 80%, transparent);
+  --ff4-field-top: color-mix(in srgb, var(--toolbar-field-background-color, #fff) 96%, white);
+  --ff4-field-bot: color-mix(in srgb, var(--toolbar-field-background-color, #fff) 96%, black);
+  --ff4-field-text: var(--toolbar-field-color, FieldText);
+  --ff4-field-border: var(--toolbar-field-border-color, rgba(0, 0, 0, .35));
+  --ff4-field-border-bottom: color-mix(in srgb, var(--ff4-field-border) 85%, black);
+  --ff4-field-focus: Highlight;
+  --ff4-tab-sel-top: color-mix(in srgb, var(--tab-selected-bgcolor, var(--toolbar-bgcolor, #fff)) 85%, white);
+  --ff4-tab-sel-bot: var(--ff4-tb-top);
+  --ff4-tab-sel-border: color-mix(in srgb, var(--ff4-border) 100%, transparent);
+  --ff4-tab-top: rgba(255, 255, 255, .38);
+  --ff4-tab-bot: rgba(255, 255, 255, .10);
+  --ff4-tab-hover-top: rgba(255, 255, 255, .60);
+  --ff4-tab-hover-bot: rgba(255, 255, 255, .28);
+  --ff4-tab-border: rgba(0, 0, 0, .40);
+  --ff4-btn-top: color-mix(in srgb, var(--ff4-tb-top) 70%, white);
+  --ff4-btn-bot: color-mix(in srgb, var(--ff4-tb-edge) 90%, transparent);
+  --ff4-btn-border: rgba(0, 0, 0, .38);
+  --ff4-content-sep: var(--ff4-border);
+  --ff4-frame-top: #e9eef5;
+  --ff4-frame-bot: #c4d0e1;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([lwtheme]) {
+    --ff4-text: #000;
+    --ff4-tb-top: #e7edf5;
+    --ff4-tb-bot: #e5ebf4;
+    --ff4-tb-edge: #d1dced;
+    --ff4-border: #a0a0a0;
+    --ff4-nav-border: rgba(55, 66, 82, .50);
+    --ff4-field-top: #f7f9fc;
+    --ff4-field-bot: #f3f6fb;
+    --ff4-field-text: #000;
+    --ff4-field-border: #a9aeb7;
+    --ff4-field-border-bottom: #858c96;
+    --ff4-field-focus: #6ea1d4;
+    --ff4-tab-sel-top: #fafbfd;
+    --ff4-tab-sel-bot: #e7edf6;
+    --ff4-tab-sel-border: rgba(48, 56, 66, .62);
+    --ff4-tab-top: #c6d0df;
+    --ff4-tab-bot: #adb7c7;
+    --ff4-tab-hover-top: #dbe3ee;
+    --ff4-tab-hover-bot: #c3ccda;
+    --ff4-tab-border: rgba(30, 38, 48, .62);
+    --ff4-btn-top: #f4f6f9;
+    --ff4-btn-bot: #d9e0e9;
+    --ff4-btn-border: #8c97a4;
+    --ff4-content-sep: #a0a0a0;
+  }
+}

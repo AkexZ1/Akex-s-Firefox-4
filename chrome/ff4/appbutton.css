@@ -1,0 +1,84 @@
+@media not -moz-pref("ff4.disable-appbutton") {
+
+  #PanelUI-button {
+    margin: 0 !important;
+    padding: 0 !important;
+    min-width: 0 !important;
+  }
+
+  #main-window:not([customizing]) #PanelUI-menu-button {
+    position: fixed !important;
+    top: 0 !important;
+    inset-inline-start: var(--ff4-appbutton-left) !important;
+    z-index: 100;
+    box-sizing: border-box !important;
+    width: var(--ff4-appbutton-w) !important;
+    height: var(--ff4-appbutton-h) !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    appearance: none !important;
+    border: 1px solid rgba(83, 42, 6, .9) !important;
+    border-top: none !important;
+    border-radius: 0 0 4px 4px !important;
+    background-color: #d7620a !important;
+    background-image: linear-gradient(rgb(247, 182, 82), rgb(215, 98, 10) 95%) !important;
+    background-clip: padding-box !important;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, .25) inset,
+                0 0 2px 1px rgba(250, 234, 169, .7) inset,
+                0 -1px 0 rgba(0, 0, 0, .1) inset !important;
+    outline: none !important;
+    color: #fff !important;
+    -moz-window-dragging: no-drag;
+  }
+
+  #main-window:not([customizing]) #PanelUI-menu-button > * {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+
+  #main-window:not([customizing]) #PanelUI-menu-button::before {
+    content: "Firefox";
+    font: bold 12px/1 "Segoe UI", system-ui, sans-serif;
+    color: #fff;
+    text-shadow: 0 0 1px rgba(0, 0, 0, .7), 0 1px 1.5px rgba(0, 0, 0, .5);
+  }
+
+  #main-window:not([customizing]) #PanelUI-menu-button::after {
+    content: "";
+    width: 9px;
+    height: 7px;
+    margin-top: 1px;
+    background: url("images/fx4/appmenu-dropmarker.png") no-repeat center;
+  }
+
+  #main-window:not([customizing]) #PanelUI-menu-button:hover {
+    background-image:
+      radial-gradient(farthest-side at center bottom, rgba(252, 240, 89, .5) 10%, rgba(252, 240, 89, 0) 70%),
+      radial-gradient(farthest-side at center bottom, rgb(236, 133, 0), rgba(255, 229, 172, 0)),
+      linear-gradient(rgb(246, 170, 69), rgb(209, 74, 0) 95%) !important;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, .25) inset,
+                0 0 2px 1px rgba(250, 234, 169, .7) inset,
+                0 -1px 0 rgba(0, 0, 0, .1) inset !important;
+  }
+
+  #main-window:not([customizing]) #PanelUI-menu-button:is(:hover:active, [open]) {
+    background-image: linear-gradient(rgb(232, 150, 58), rgb(184, 62, 0) 95%) !important;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, .35) inset,
+                0 0 3px 1px rgba(110, 40, 0, .45) inset !important;
+  }
+
+  #main-window:not([customizing]) #PanelUI-menu-button:-moz-window-inactive {
+    filter: saturate(.8);
+  }
+}

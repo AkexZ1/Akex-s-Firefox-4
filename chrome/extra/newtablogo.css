@@ -1,0 +1,38 @@
+@-moz-document url(about:newtab), url(about:home) {
+
+  .logo-and-wordmark-wrapper > *,
+  .logo-and-wordmark .logo,
+  .logo-and-wordmark .wordmark {
+    display: none !important;
+  }
+
+  .logo-and-wordmark-wrapper {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin-inline: auto !important;
+  }
+
+  .logo-and-wordmark-wrapper::before {
+    content: "" !important;
+    display: block !important;
+    width: min( min(72vw, 360px), 360px) !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    flex: 0 0 auto !important;
+    background-image: url("extra_images/nobody.jpg") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+  }
+
+  .search-wrapper .logo-and-wordmark {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    margin-inline: auto !important;
+  }
+}

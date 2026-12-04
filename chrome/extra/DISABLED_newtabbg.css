@@ -1,0 +1,9 @@
+@-moz-document url("about:newtab"), url("about:home") {
+  body {
+    background-image: url("extra_images/bg.jpg") !important;
+    background-repeat: no-repeat !important;
+    background-position: center center !important;
+    background-size: 100% 100% !important;
+    background-attachment: fixed !important;
+  }
+}

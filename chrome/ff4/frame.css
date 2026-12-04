@@ -1,0 +1,77 @@
+:root {
+  --ff4-frame-w: 8px;
+}
+
+@media not -moz-pref("ff4.disable-frame") {
+
+  #main-window[sizemode="normal"]:not([inFullscreen]) {
+    box-sizing: border-box !important;
+    padding: 0 var(--ff4-frame-w) var(--ff4-frame-w) !important;
+    --ff4-appbutton-left: calc(var(--ff4-frame-w) + 2px);
+  }
+
+  #main-window[sizemode="normal"]:not([inFullscreen]) #browser {
+    border: 1px solid rgba(0, 0, 0, .55) !important;
+    border-top: none !important;
+  }
+
+  #main-window[sizemode="normal"]:not([inFullscreen]) {
+    --ff4-frame-color: var(--lwt-accent-color, #c4d0e1);
+    --ff4-frame-gray: #d4dae1;
+    --ff4-frame-fade-start: calc(var(--ff4-title-h) + var(--ff4-tab-h));
+    --ff4-frame-fade-len: 56px;
+    --ff4-frame-radius: 8px 8px 6px 6px;
+    --ff4-glass-shine: 1;
+    background: transparent !important;
+  }
+
+  #main-window[sizemode="normal"]:not([inFullscreen])::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: var(--ff4-frame-radius);
+    background:
+      linear-gradient(112deg,
+        transparent 0%, transparent 14%,
+        rgba(255, 255, 255, calc(.30 * var(--ff4-glass-shine))) 14%,
+        rgba(255, 255, 255, calc(.30 * var(--ff4-glass-shine))) 31%,
+        transparent 31%, transparent 47%,
+        rgba(255, 255, 255, calc(.17 * var(--ff4-glass-shine))) 47%,
+        rgba(255, 255, 255, calc(.17 * var(--ff4-glass-shine))) 58%,
+        transparent 58%, transparent 100%) top / 100% var(--ff4-frame-fade-start) no-repeat,
+      linear-gradient(rgba(255, 255, 255, calc(.30 * var(--ff4-glass-shine))),
+                      rgba(255, 255, 255, 0) 60px) top / 100% 60px no-repeat,
+      var(--lwt-header-image, none) right top / auto no-repeat,
+      linear-gradient(transparent var(--ff4-frame-fade-start),
+                      var(--ff4-frame-gray) calc(var(--ff4-frame-fade-start) + var(--ff4-frame-fade-len)));
+    background-color: var(--ff4-frame-color);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .50),
+                inset 0 1px 0 rgba(255, 255, 255, .80),
+                inset 0 0 0 2px rgba(255, 255, 255, .10);
+  }
+
+  #main-window[sizemode="normal"]:not([inFullscreen]):-moz-window-inactive::before {
+    filter: saturate(.55) brightness(1.07);
+  }
+
+  @media (prefers-color-scheme: light) {
+    #main-window[sizemode="normal"]:not([inFullscreen]):not([lwtheme]) {
+      --ff4-frame-color: #c4d0e1;
+    }
+  }
+
+  #main-window[sizemode="normal"]:not([inFullscreen]) #browser {
+    border-radius: 0 0 2px 2px !important;
+  }
+
+  #main-window:is([sizemode="maximized"], [sizemode="fullscreen"], [inFullscreen]) {
+    padding: 0 !important;
+    box-shadow: none !important;
+  }
+
+  #main-window:is([sizemode="maximized"], [sizemode="fullscreen"], [inFullscreen]) #browser {
+    border: none !important;
+  }
+}
