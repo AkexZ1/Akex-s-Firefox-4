@@ -5,7 +5,7 @@
 Just firefox 4 look, lmao
 
 <p align="center">
-  <img src="https://img4.gelbooru.com/images/ed/c5/edc5028f7f46f7759a7a731f7c46f149.jpg">
+  <img src="[https://img4.gelbooru.com/images/ed/c5/edc5028f7f46f7759a7a731f7c46f149.jpg](https://files.catbox.moe/ltnnob.jpg)">
 </p>
 
 I'll make a description in the future, too lazy right meow
