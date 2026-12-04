@@ -1,6 +1,9 @@
 # Akex's shitty F4 recreation
 
-Just firefox 4 look, lmao
+Just the firefox 4 look, nothing else, trynna recreate it with just CSS, lmao
+
+Some code was taken from [random firefox classic look repos](https://github.com/Aris-t2/CustomCSSforFx#:~:text=random%20firefox%20classic%20look%20repos), mainly the images and like 2-3 lines of code that I was feeling lazy to type
+(being lazy is awesome guys)
 
 <p align="center">
   <img src="https://files.catbox.moe/ltnnob.jpg">
