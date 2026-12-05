@@ -5,6 +5,8 @@ Just the firefox 4 look, nothing else, trynna recreate it with just CSS, lmao
 Some code was taken from [random firefox classic look repos](https://github.com/Aris-t2/CustomCSSforFx#:~:text=random%20firefox%20classic%20look%20repos), mainly the images and like 2-3 lines of code that I was feeling lazy to type
 (being lazy is awesome guys)
 
+Also this for the [aero buttons](https://github.com/Sand216/AeroFirefox/tree/3.0-test)
+
 <p align="center">
   <img src="https://files.catbox.moe/ltnnob.jpg">
 </p>
